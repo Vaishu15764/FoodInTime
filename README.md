@@ -132,7 +132,7 @@ Streamlit will provide a local URL in your terminal. Open it in your browser to 
 Add your Streamlit application screenshots here.
 
 ```markdown
-![FoodInTime Application](screenshots/foodintime.jpeg)
+![FoodInTime Application](screenshots/FoodInTime.jpeg)
 ![FoodInTime Prediction](screenshots/prediction.jpeg)
 ```
 
