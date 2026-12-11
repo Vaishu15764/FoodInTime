@@ -127,14 +127,14 @@ streamlit run app.py
 
 Streamlit will provide a local URL in your terminal. Open it in your browser to use FoodInTime.
 
+
 ## 📸 Application Preview
 
-Add your Streamlit application screenshots here.
-
-```markdown
+### FoodInTime Application
 ![FoodInTime Application](screenshots/FoodInTime.jpeg)
+
+### Prediction Result
 ![FoodInTime Prediction](screenshots/prediction.jpeg)
-```
 
 ## 🎯 Project Outcome
 
